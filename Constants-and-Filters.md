@@ -18,7 +18,7 @@ This constant allows you to disable the “pretty URLs” for the portfolio post
 
 To disable the rewrite, place this in your functions.php or any custom plugin:
 
-    define('EDD_DISABLE_REWRITE', true);
+    define('STAG_DISABLE_REWRITE', true);
 
 **Note:** You will want to resave your permalink structure after doing this.
 
