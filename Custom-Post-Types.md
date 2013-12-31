@@ -5,7 +5,7 @@
 - Team
 - Testimonials
 
-By default, plugin doesn’t adds the custom post type files on your WordPress. You’ll need to define theme ˆn your theme to activate them. For instance, to use *Portfolio* custom post type, you’ll have to add the following in your theme:
+By default, plugin doesn’t adds the custom post type files on your WordPress. You’ll need to define theme in your theme to activate them. For instance, to use *Portfolio* custom post type, you’ll have to add the following in your theme:
 
     add_theme_support( 'post-type', array( 'portfolio' ) );
 
