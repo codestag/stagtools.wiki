@@ -1,0 +1,1 @@
+StagTools is an open source Shortcode builder for WordPress and lovingly crafted by Codestag and the team ❤️ 
